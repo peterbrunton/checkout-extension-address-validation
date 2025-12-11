@@ -1,0 +1,4 @@
+{
+  "validation.info": "All address fields must be {characterLimit} characters or less.",
+  "validation.error": "The following fields exceed the {characterLimit} character limit: {fields}"
+}
